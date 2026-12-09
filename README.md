@@ -33,27 +33,20 @@ Then ask your agent something like:
 
 From an actual audit of a large enterprise software site (AEM behind Akamai):
 
-**Before — what the audit surfaced:**
+**Before — what the audit found on the site:**
 
-- Agentic SEO score: **F (9/100)** — `/llms.txt` 404, brand-only `<h1>`, no
-  `SoftwareApplication` schema for flagship products
-- Two-hop redirect chain on the root domain (`apex` → `www` → `/en-in/home`)
-- Meta description 190 characters, truncated in SERPs
-- Clean foundation where it mattered: 159 ms TTFB, 0/30 images missing alt or
-  dimensions, strong named customer proof — so the pitch was content and
-  entity gaps, not tech fixes
+- Score 9/100. Basically invisible to AI tools. No `/llms.txt` (the file that tells ChatGPT what your site is), the homepage headline was just the brand name, and nothing told AI what their products are.
+- The main URL redirected twice before loading, which slows crawlers down.
+- The Google description was too long and got cut off in search results.
+- Good news: the site was fast and technically clean, so the fixes were about content and AI visibility, not heavy tech work.
 
-**After — what the report handed over:**
+**After — what the report gave them:**
 
-- A one-hop redirect rule, a trimmed meta, and a value-proposition H1 as
-  week-1 quick wins
-- A starter `/llms.txt` (under 2K tokens) mapping the site's real product,
-  training and case-study pages
-- Copy-paste `robots.txt` AI-crawler rules (`GPTBot`, `OAI-SearchBot`,
-  `ClaudeBot`, `PerplexityBot`, `Google-Extended`)
-- `SoftwareApplication` + `FAQPage` JSON-LD blocks ready to paste
-- A phased roadmap: quick wins → GEO/schema upgrades → performance and
-  controlled refresh tests
+- Week 1 quick wins: one redirect instead of two, shorter description, headline that actually says what they do.
+- A ready-made `/llms.txt` pointing AI tools to their best pages.
+- Copy-paste rules to control which AI bots can read the site.
+- Ready-to-paste code so AI understands their products.
+- A step by step plan, quick wins first, bigger upgrades after.
 
 ## Report structure
 
